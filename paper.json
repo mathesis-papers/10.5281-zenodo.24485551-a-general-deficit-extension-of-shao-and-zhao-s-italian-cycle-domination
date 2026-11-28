@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24485551",
     "current_version": 2,
     "doi": "10.5281/zenodo.24485552",
+    "kind": "note",
     "lean_source": {
       "revision": "7d127fe3daacaa59991ac9a3ed5e2931a1eeadeb",
       "url": "https://github.com/the-omega-institute/trureturing/blob/7d127fe3daacaa59991ac9a3ed5e2931a1eeadeb/D5/S3/Combinatorics/Graph/ItalianDomination/CycleDeficit.lean"
@@ -55,10 +56,12 @@
     "title": "A general-deficit extension of Shao and Zhao's Italian cycle-domination formulas",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-23T23:44:10.693986944Z",
         "revision": "2",
-        "version": 2
+        "version": 2,
+        "version_label": null
       }
     ],
     "work": "shao-zhao-italian-cycle-closed-form"
