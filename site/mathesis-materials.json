@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "shao-zhao-italian-cycle-closed-form",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/shao-zhao-italian-cycle-closed-form",
-  "site_url": "https://papers.trureturing.org/shao-zhao-italian-cycle-closed-form/",
   "doi": "10.5281/zenodo.24485552",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/shao-zhao-italian-cycle-closed-form",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/shao-zhao-italian-cycle-closed-form/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "shao-zhao-italian-cycle-closed-form"
 }
